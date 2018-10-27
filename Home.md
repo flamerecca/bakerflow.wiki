@@ -9,3 +9,5 @@ Welcome to the bakerflow wiki!
 # auto-generate services
 
 # auto-generate swagger API document
+
+[中文版](中文版)
